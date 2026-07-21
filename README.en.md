@@ -2,11 +2,13 @@
 
 # Interactive Html Bom
 
-Interactive BOM (Bill of Materials) viewer for JLCPCB EDA Professional Edition (V3).
+- This extension is a redesigned version of [交互式BOM(移植版)](https://jlc-ext.com/item/oshwhub/interactive-html-bom).
+- Interactive BOM (Bill of Materials) viewer for EasyEDA Professional (V3).
 
 ## Features
 
 ![alt text](images/Ibom1.png)
+![alt text](images/Ibom2.png)
 
 - Open the interactive BOM viewer directly inside the PCB editor
 - BOM table and PCB view linked highlighting — click a row to locate the component
@@ -21,11 +23,13 @@ Interactive BOM (Bill of Materials) viewer for JLCPCB EDA Professional Edition (
 
 ## Usage
 
-1. Open a PCB file in JLCPCB EDA Professional Edition
-2. Top menu bar → **iBOM** → **Open Interactive BOM**
+1. Open a PCB file in EasyEDA Professional
+2. Top menu bar → **iBOM** → **打开交互式 BOM...**
 3. Wait a few seconds for data collection to complete, the iBOM renders automatically
 
-Export HTML: Menu bar → **iBOM** → **Export HTML File**
+Export HTML: Menu bar → **iBOM** → **导出 HTML 文件...**
+
+About: Menu bar → **iBOM** → **关于...**
 
 ## Origin
 
