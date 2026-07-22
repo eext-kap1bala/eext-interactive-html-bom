@@ -3,7 +3,7 @@
 	"uuid": "e656d6fe8afb429cafc84ba36f26a44d",
 	"displayName": "交互式BOM(移植美化版)",
 	"description": "交互式 BOM 查看器，基于 InteractiveHtmlBom 项目移植而来",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"publisher": "卡皮巴拉",
 	"engines": {
 		"eda": "^3.2.0"
